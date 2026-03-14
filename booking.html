@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Запись</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h1>Онлайн запись</h1>
+
+<input id="patient" placeholder="Пациент">
+<input id="date" type="date">
+<button onclick="book()">Записать</button>
+
+<ul id="appointments"></ul>
+
+<script src="config.js"></script>
+<script src="api/supabase.js"></script>
+<script src="js/booking.js"></script>
+
+</body>
+</html>
